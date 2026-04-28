@@ -98,6 +98,7 @@ done
 if [[ ! -f "$CONFIG_FILE" ]]; then
   echo "[bootstrap] Creating ${CONFIG_FILE}"
   cat > "$CONFIG_FILE" <<EOF
+model: ${LLM_MODEL:-openrouter/free}
 terminal:
   backend: ${TERMINAL_ENV:-${TERMINAL_BACKEND:-local}}
   cwd: ${TERMINAL_CWD:-/data/workspace}
